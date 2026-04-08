@@ -65,7 +65,7 @@ export class GameService {
   /** Grace-period timers: deviceId → timeout handle */
   private disconnectTimers = new Map<string, NodeJS.Timeout>();
   /** Grace window before a disconnected player is removed (ms) */
-  private readonly GRACE_MS = 30_000;
+  private readonly GRACE_MS = 15 * 60_000; // 15 minutes
 
   /** Tracks which movie modality comes next per game (cycles through 3) */
   private movieModalityIndex = new Map<string, number>();

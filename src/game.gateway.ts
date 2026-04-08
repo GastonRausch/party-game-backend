@@ -16,7 +16,14 @@ function redactRound(round: Round) {
   return { ...round, content: null };
 }
 
-@WebSocketGateway({ cors: { origin: '*' } })
+@WebSocketGateway({
+  cors: { origin: '*' },
+  // Give phones in background more time before the server considers them gone.
+  // pingInterval: how often the server pings connected clients (ms)
+  // pingTimeout:  how long to wait for a pong before declaring disconnect (ms)
+  pingInterval: 10_000,
+  pingTimeout: 60_000,
+})
 export class GameGateway implements OnGatewayDisconnect {
   @WebSocketServer() server: Server;
 
