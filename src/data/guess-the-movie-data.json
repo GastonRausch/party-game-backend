@@ -1,0 +1,309 @@
+[
+  {
+    "movie": "Shrek",
+    "characters": [
+      "Fiona",
+      "Shrek",
+      "Burro"
+    ],
+    "dialogs": [
+      "Mejor afuera que adentro, eso digo yo.",
+      "¿Qué haces en mi pantano?",
+      "¡Estoy al límite!"
+    ],
+    "title": "Shrek",
+    "image": "https://m.media-amazon.com/images/M/MV5BN2FkMTRkNTUtYTI0NC00ZjI4LWI5MzUtMDFmOGY0NmU2OGY1XkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "El Rey León",
+    "characters": [
+      "Simba",
+      "Mufasa",
+      "Timón",
+      "Pumba",
+      "Scar"
+    ],
+    "dialogs": [
+      "¡Hakuna Matata!",
+      "Recuerda quién eres.",
+      "Me río ante el peligro."
+    ],
+    "title": "The Lion King",
+    "image": "https://m.media-amazon.com/images/M/MV5BZGRiZDZhZjItM2M3ZC00Y2IyLTk3Y2MtMWY5YjliNDFkZTJlXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Titanic",
+    "characters": [
+      "Jack",
+      "Rose",
+      "Cal"
+    ],
+    "dialogs": [
+      "¡Soy el rey del mundo!",
+      "Nunca te soltaré, Jack.",
+      "El corazón de una mujer es un océano de secretos."
+    ],
+    "title": "Titanic",
+    "image": "https://m.media-amazon.com/images/M/MV5BYzYyN2FiZmUtYWYzMy00MzViLWJkZTMtOGY1ZjgzNWMwN2YxXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Mi pobre angelito",
+    "characters": [
+      "Kevin",
+      "Harry",
+      "Marv"
+    ],
+    "dialogs": [
+      "Quédate con el cambio, sucio animal.",
+      "Esta es mi casa, tengo que defenderla.",
+      "Feliz Navidad, sucio animal."
+    ],
+    "title": "Home Alone",
+    "image": "https://m.media-amazon.com/images/M/MV5BNzNmNmQ2ZDEtMTc1MS00NjNiLThlMGUtZmQxNTg1Nzg5NWMzXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "El caballero de la noche",
+    "characters": [
+      "Batman",
+      "Joker",
+      "Harvey Dent"
+    ],
+    "dialogs": [
+      "¿Por qué tan serio?",
+      "O mueres como héroe o vives lo suficiente para volverte el villano.",
+      "Yo soy la noche."
+    ],
+    "title": "The Dark Knight",
+    "image": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Forrest Gump",
+    "characters": [
+      "Forrest",
+      "Jenny",
+      "Teniente Dan"
+    ],
+    "dialogs": [
+      "La vida es como una caja de chocolates.",
+      "¡Corre, Forrest, corre!",
+      "Mi nombre es Forrest Gump."
+    ],
+    "title": "Forrest Gump",
+    "image": "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "El padrino",
+    "characters": [
+      "Michael Corleone",
+      "Vito Corleone",
+      "Tom Hagen"
+    ],
+    "dialogs": [
+      "Le haré una oferta que no podrá rechazar.",
+      "Deja la pistola, toma los cannoli.",
+      "Justo cuando creía que estaba fuera, me vuelven a meter."
+    ],
+    "title": "The Godfather",
+    "image": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Parque Jurásico",
+    "characters": [
+      "Dr. Grant",
+      "Dr. Malcolm",
+      "Hammond"
+    ],
+    "dialogs": [
+      "La vida se abre camino.",
+      "Agárrense fuerte.",
+      "Bienvenidos a Jurassic Park."
+    ],
+    "title": "Jurassic Park",
+    "image": "https://m.media-amazon.com/images/M/MV5BMjM2MDgxMDg0Nl5BMl5BanBnXkFtZTgwNTM2OTM5NDE@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Harry Potter y la piedra filosofal",
+    "characters": [
+      "Harry",
+      "Hermione",
+      "Dumbledore",
+      "Snape"
+    ],
+    "dialogs": [
+      "Eres un mago, Harry.",
+      "Es LeviOsa, no LevioSA.",
+      "Después de todo este tiempo... Siempre."
+    ],
+    "title": "Harry Potter and the Philosopher's Stone",
+    "image": "https://m.media-amazon.com/images/M/MV5BOTA1Mzc2N2ItZWRiNS00MjQzLTlmZDQtMjU0NmY1YWRkMGQ4XkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Toy Story",
+    "characters": [
+      "Woody",
+      "Buzz Lightyear",
+      "Rex"
+    ],
+    "dialogs": [
+      "¡Hasta el infinito y más allá!",
+      "Hay una serpiente en mi bota.",
+      "Tienes un amigo en mí."
+    ],
+    "title": "Toy Story",
+    "image": "https://m.media-amazon.com/images/M/MV5BZTA3OWVjOWItNjE1NS00NzZiLWE1MjgtZDZhMWI1ZTlkNzYwXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Matrix",
+    "characters": [
+      "Neo",
+      "Morfeo",
+      "Trinity",
+      "Agente Smith"
+    ],
+    "dialogs": [
+      "No hay cuchara.",
+      "Bienvenido al mundo real.",
+      "Sé kung fu."
+    ],
+    "title": "The Matrix",
+    "image": "https://m.media-amazon.com/images/M/MV5BN2NmN2VhMTQtMDNiOS00NDlhLTliMjgtODE2ZTY0ODQyNDRhXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Avengers: Endgame",
+    "characters": [
+      "Iron Man",
+      "Capitán América",
+      "Thor",
+      "Thanos"
+    ],
+    "dialogs": [
+      "Yo soy Iron Man.",
+      "¡Vengadores, reúnanse!",
+      "Usé las gemas para destruir las gemas."
+    ],
+    "title": "Avengers: Endgame",
+    "image": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Pulp Fiction",
+    "characters": [
+      "Vincent Vega",
+      "Jules",
+      "Mia Wallace"
+    ],
+    "dialogs": [
+      "¡Di 'qué' otra vez!",
+      "Hamburguesa Royale con queso.",
+      "¿Hablas inglés?"
+    ],
+    "title": "Pulp Fiction",
+    "image": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Buscando a Nemo",
+    "characters": [
+      "Nemo",
+      "Marlin",
+      "Dory"
+    ],
+    "dialogs": [
+      "Si la vida te derrota que hay que hacer? - No se que hay que hacer - Nadaremos, Nadaremos ♪",
+      "P. Sherman, calle Wallaby 42, Sídney.",
+      "Los peces son amigos, no comida."
+    ],
+    "title": "Finding Nemo",
+    "image": "https://m.media-amazon.com/images/M/MV5BMTc5NjExNTA5OV5BMl5BanBnXkFtZTYwMTQ0ODY2._V1_SX300.jpg"
+  },
+  {
+    "movie": "El origen",
+    "characters": [
+      "Cobb",
+      "Arthur",
+      "Ariadna"
+    ],
+    "dialogs": [
+      "Tenemos que ir más profundo.",
+      "No tengas miedo de soñar un poco más en grande.",
+      "Una idea es como un virus."
+    ],
+    "title": "Inception",
+    "image": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Piratas del Caribe",
+    "characters": [
+      "Jack Sparrow",
+      "Will Turner",
+      "Elizabeth Swann"
+    ],
+    "dialogs": [
+      "¿Por qué se acabó el ron?",
+      "Este es el día que siempre recordarás como el día en que casi atrapas al Capitán Jack Sparrow.",
+      "No todo el tesoro es plata y oro, amigo."
+    ],
+    "title": "Pirates of the Caribbean",
+    "image": "https://m.media-amazon.com/images/M/MV5BNDhlMzEyNzItMTA5Mi00YWRhLThlNTktYTQyMTA0MDIyNDEyXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Frozen",
+    "characters": [
+      "Elsa",
+      "Anna",
+      "Olaf"
+    ],
+    "dialogs": [
+      "¡Libre soy!",
+      "¿Quieres hacer un muñeco de nieve?",
+      "Algunas personas valen la pena derretirse."
+    ],
+    "title": "Frozen",
+    "image": "https://m.media-amazon.com/images/M/MV5BMTQ1MjQwMTE5OF5BMl5BanBnXkFtZTgwNjk3MTcyMDE@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Los Vengadores",
+    "characters": [
+      "Iron Man",
+      "Hulk",
+      "Viuda Negra",
+      "Nick Fury"
+    ],
+    "dialogs": [
+      "Dios de pacotilla.",
+      "Tenemos a Hulk.",
+      "Siempre estoy enojado."
+    ],
+    "title": "The Avengers",
+    "image": "https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "Buenos muchachos",
+    "characters": [
+      "Henry Hill",
+      "Jimmy Conway",
+      "Tommy DeVito"
+    ],
+    "dialogs": [
+      "Desde que tengo uso de razón, siempre quise ser un gángster.",
+      "¿Gracioso cómo? ¿Como si fuera un payaso?",
+      "Nunca traiciones a tus amigos."
+    ],
+    "title": "Goodfellas",
+    "image": "https://m.media-amazon.com/images/M/MV5BN2E5NzI2ZGMtY2VjNi00YTRjLWI1MDUtZGY5OWU1MWJjZjRjXkEyXkFqcGc@._V1_SX300.jpg"
+  },
+  {
+    "movie": "¿Qué pasó ayer?",
+    "characters": [
+      "Phil",
+      "Stu",
+      "Alan",
+      "Doug"
+    ],
+    "dialogs": [
+      "Lo que pasa en Las Vegas, se queda en Las Vegas.",
+      "A los tigres les encanta la pimienta. Odian la canela.",
+      "Somos los mejores amigos que alguien podría tener."
+    ],
+    "title": "The Hangover",
+    "image": "https://m.media-amazon.com/images/M/MV5BNDI2MzBhNzgtOWYyOS00NDM2LWE0OGYtOGQ0M2FjMTI2NTllXkEyXkFqcGc@._V1_SX300.jpg"
+  }
+]
